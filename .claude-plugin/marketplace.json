@@ -1,0 +1,7 @@
+{
+  "name": "trading-d",
+  "owner": {"name": "Dulat"},
+  "plugins": [
+    {"name": "trading-d-skills", "source": "./", "description": "11 скиллов Claude для XAUUSD и BTCUSD под сетап №1", "category": "productivity"}
+  ]
+}

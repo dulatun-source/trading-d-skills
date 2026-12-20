@@ -1,0 +1,8 @@
+{
+  "name": "trading-d-skills",
+  "description": "11 скиллов Claude для XAUUSD и BTCUSD под сетап №1 «Поглощение + лимитка»: сканер, новости, вход, план, машина времени, риск, лот, тикет MT5, алерты, разбор сделок, COT.",
+  "version": "1.0.0",
+  "author": {"name": "Dulat"},
+  "license": "MIT",
+  "skills": "./"
+}
